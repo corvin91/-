@@ -1,0 +1,23 @@
+alert('salom pizdukcha')
+//alert('sen geyligini kimdirlar bilaadimi')
+//alert('sen sunaqa narsalani korasanmi')
+//alert('seni ssuncha qizla bilan yurib gaplashvotgasnini kimdir biladimi')
+//alert('jigariim boganing uchun mayli etmiman otenga va onenga ')
+//alert('yoki etimi')
+alert('bopti hozir laqabii yoshini nima oyin oynashini yoz oynidagi id yoki nikini ber')
+let ism = prompt('laqabini yoz')
+let age = prompt('yoshini yoz')
+let game = prompt('nima oyni oynisan')
+let id = prompt('oyindagi nik yoki id')
+alert('qalesan,'+ism+'!' )
+alert('odamlaga nima bovotti shu yoshdayama,'+age+'!')
+alert('yaxshi,'+game+'shuni oynasan')
+alert(id+'haliro shungdan kirib duzya tashab qoyaman,'+id+'aniq shumu!' )
+console.log('laqab:'+ ism)
+console.log('yosh:'+age)
+console.log('oyin:' +game)
+console.log('id:' +id)
+console.log()
+
+
+
